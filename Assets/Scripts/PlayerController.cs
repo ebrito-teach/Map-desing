@@ -9,11 +9,13 @@ public class PlayerController : MonoBehaviour
     private Rigidbody2D rb;
     private InputSystem_Actions inputActions;
     private Vector2 moveInput;
+    private Animator animator;
 
     void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
         inputActions = new InputSystem_Actions();
+        animator = GetComponent<Animator>();
     }
 
     void OnEnable()
@@ -38,6 +40,17 @@ public class PlayerController : MonoBehaviour
     private void OnMoveCanceled(InputAction.CallbackContext ctx)
     {
         moveInput = Vector2.zero;
+    }
+
+    private void Update()
+    {
+        bool isMoving = moveInput.sqrMagnitude > 0.01f;
+        animator.SetBool("IsMoving", isMoving);
+        if(isMoving)
+        {
+            animator.SetFloat("MoveX", moveInput.x);
+            animator.SetFloat("MoveY", moveInput.y);
+        }
     }
 
     void FixedUpdate()
