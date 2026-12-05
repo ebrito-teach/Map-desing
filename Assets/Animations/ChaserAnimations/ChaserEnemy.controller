@@ -201,22 +201,22 @@ AnimatorStateMachine:
   m_ChildStates:
   - serializedVersion: 1
     m_State: {fileID: -2292466699156416872}
-    m_Position: {x: 280, y: 40, z: 0}
+    m_Position: {x: 220, y: -90, z: 0}
   - serializedVersion: 1
     m_State: {fileID: 943077052133038189}
-    m_Position: {x: 670, y: 30, z: 0}
+    m_Position: {x: 220, y: 50, z: 0}
   - serializedVersion: 1
     m_State: {fileID: 7991048985648447007}
-    m_Position: {x: 580, y: -250, z: 0}
+    m_Position: {x: 520, y: 50, z: 0}
   m_ChildStateMachines: []
   m_AnyStateTransitions:
   - {fileID: -6767536602064435687}
   m_EntryTransitions: []
   m_StateMachineTransitions: {}
   m_StateMachineBehaviours: []
-  m_AnyStatePosition: {x: 280, y: -240, z: 0}
-  m_EntryPosition: {x: 250, y: -100, z: 0}
-  m_ExitPosition: {x: 280, y: -180, z: 0}
+  m_AnyStatePosition: {x: 240, y: -350, z: 0}
+  m_EntryPosition: {x: 240, y: -220, z: 0}
+  m_ExitPosition: {x: 240, y: 190, z: 0}
   m_ParentStateMachinePosition: {x: 800, y: 20, z: 0}
   m_DefaultState: {fileID: -2292466699156416872}
 --- !u!1101 &5323781652939207063
