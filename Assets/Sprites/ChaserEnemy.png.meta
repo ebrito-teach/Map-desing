@@ -1,133 +1,136 @@
 fileFormatVersion: 2
-guid: 941c3a5dc6f15d74ab60316f40d5d7be
+guid: 94f8dfa3ead21254c9de48f0bc218728
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -3935032340282478731
-    second: Enemigo_0
+      213: -1409448038111149204
+    second: ChaserEnemy_0
   - first:
-      213: 5640606235071657281
-    second: Enemigo_1
+      213: -5297330154540756488
+    second: ChaserEnemy_1
   - first:
-      213: 522171849847597119
-    second: Enemigo_2
+      213: -7649073136278577628
+    second: ChaserEnemy_2
   - first:
-      213: -3768304701640517837
-    second: Enemigo_3
+      213: 7338495404686391394
+    second: ChaserEnemy_3
   - first:
-      213: -7023616270577627430
-    second: Enemigo_4
+      213: -3027619693864777979
+    second: ChaserEnemy_4
   - first:
-      213: 3348290349081841948
-    second: Enemigo_5
+      213: 2019855180141854131
+    second: ChaserEnemy_5
   - first:
-      213: 8387196512094824188
-    second: Enemigo_6
+      213: 2345950912054976974
+    second: ChaserEnemy_6
   - first:
-      213: -4009610706927973638
-    second: Enemigo_7
+      213: -2973597686767874920
+    second: ChaserEnemy_7
   - first:
-      213: 5723375717348193713
-    second: Enemigo_8
+      213: 4805841491143646429
+    second: ChaserEnemy_8
   - first:
-      213: 2562790105325175043
-    second: Enemigo_9
+      213: 8688761338297943981
+    second: ChaserEnemy_9
   - first:
-      213: -7114535405588506839
-    second: Enemigo_10
+      213: -990731007257620102
+    second: ChaserEnemy_10
   - first:
-      213: -8259466611684620022
-    second: Enemigo_11
+      213: 721384916506144018
+    second: ChaserEnemy_11
   - first:
-      213: -8815346137704585441
-    second: Enemigo_12
+      213: -6512094025465421691
+    second: ChaserEnemy_12
   - first:
-      213: -6108592919375557957
-    second: Enemigo_13
+      213: -8810000682913474894
+    second: ChaserEnemy_13
   - first:
-      213: -8304983837266327067
-    second: Enemigo_14
+      213: 6076656398784462786
+    second: ChaserEnemy_14
   - first:
-      213: -2983080674181379416
-    second: Enemigo_15
+      213: -8262032618392582813
+    second: ChaserEnemy_15
   - first:
-      213: -729463275413038036
-    second: Enemigo_16
+      213: -5128515676464651423
+    second: ChaserEnemy_16
   - first:
-      213: 5613889196680335839
-    second: Enemigo_17
+      213: 7914861643139748357
+    second: ChaserEnemy_17
   - first:
-      213: 4947310127436144819
-    second: Enemigo_18
+      213: -5017102127395900575
+    second: ChaserEnemy_18
   - first:
-      213: 1675589234071644741
-    second: Enemigo_19
+      213: 3455781931481411148
+    second: ChaserEnemy_19
   - first:
-      213: 2393678611914741536
-    second: Enemigo_20
+      213: 5034377108423714707
+    second: ChaserEnemy_20
   - first:
-      213: -7837026688998101258
-    second: Enemigo_21
+      213: 6530349626327915172
+    second: ChaserEnemy_21
   - first:
-      213: -4597746676134745244
-    second: Enemigo_22
+      213: -8405332380436042168
+    second: ChaserEnemy_22
   - first:
-      213: 3151510741838561572
-    second: Enemigo_23
+      213: 4185272733261464605
+    second: ChaserEnemy_23
   - first:
-      213: 1912859307429730215
-    second: Enemigo_24
+      213: -4968102770062494080
+    second: ChaserEnemy_24
   - first:
-      213: -7802750324843566963
-    second: Enemigo_25
+      213: -2323444308375274844
+    second: ChaserEnemy_25
   - first:
-      213: -1832820935676346541
-    second: Enemigo_26
+      213: 1195346602147503506
+    second: ChaserEnemy_26
   - first:
-      213: -5535001237090614597
-    second: Enemigo_27
+      213: 7073868800177243196
+    second: ChaserEnemy_27
   - first:
-      213: 7084685738494901588
-    second: Enemigo_28
+      213: 7802948384639784310
+    second: ChaserEnemy_28
   - first:
-      213: -6229414745535553908
-    second: Enemigo_29
+      213: -38559382697485355
+    second: ChaserEnemy_29
   - first:
-      213: -1629261682516477416
-    second: Enemigo_30
+      213: -1291307297123459306
+    second: ChaserEnemy_30
   - first:
-      213: -7723490751566235336
-    second: Enemigo_31
+      213: 5309627728143848687
+    second: ChaserEnemy_31
   - first:
-      213: 8809431097334777430
-    second: Enemigo_32
+      213: 3934931760611131843
+    second: ChaserEnemy_32
   - first:
-      213: -4266198857456905468
-    second: Enemigo_33
+      213: -2943624102912019945
+    second: ChaserEnemy_33
   - first:
-      213: 8894840354678522977
-    second: Enemigo_34
+      213: -381471348976489814
+    second: ChaserEnemy_34
   - first:
-      213: 446139531756320726
-    second: Enemigo_35
+      213: -8242815482005885883
+    second: ChaserEnemy_35
   - first:
-      213: -6606035971728114225
-    second: Enemigo_36
+      213: 3362912413447316081
+    second: ChaserEnemy_36
   - first:
-      213: -5758177190117732893
-    second: Enemigo_37
+      213: -8662137348585093442
+    second: ChaserEnemy_37
   - first:
-      213: -4073920154573113109
-    second: Enemigo_38
+      213: -1633405569611645809
+    second: ChaserEnemy_38
   - first:
-      213: 7050828617978603977
-    second: Enemigo_39
+      213: 8927688469757000734
+    second: ChaserEnemy_39
   - first:
-      213: -2626395440790599309
-    second: Enemigo_40
+      213: -3857250661907235468
+    second: ChaserEnemy_40
   - first:
-      213: -6777230211116127988
-    second: Enemigo_41
+      213: -6757401988058603460
+    second: ChaserEnemy_41
+  - first:
+      213: 7476351481690938151
+    second: ChaserEnemy_42
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -275,7 +278,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Enemigo_0
+      name: ChaserEnemy_0
       rect:
         serializedVersion: 2
         x: 0
@@ -290,14 +293,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 57fe9c96fe4f369c0800000000000000
-      internalID: -3935032340282478731
+      spriteID: c6383071a72a07ce0800000000000000
+      internalID: -1409448038111149204
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemigo_1
+      name: ChaserEnemy_1
       rect:
         serializedVersion: 2
         x: 32
@@ -312,14 +315,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 145bc4f4c75774e40800000000000000
-      internalID: 5640606235071657281
+      spriteID: 8f112a87a4a1c76b0800000000000000
+      internalID: -5297330154540756488
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemigo_2
+      name: ChaserEnemy_2
       rect:
         serializedVersion: 2
         x: 64
@@ -334,14 +337,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f38efd5e7802f3700800000000000000
-      internalID: 522171849847597119
+      spriteID: 42ed123528809d590800000000000000
+      internalID: -7649073136278577628
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemigo_3
+      name: ChaserEnemy_3
       rect:
         serializedVersion: 2
         x: 96
@@ -356,14 +359,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3375845d6da44bbc0800000000000000
-      internalID: -3768304701640517837
+      spriteID: 2683b2680b297d560800000000000000
+      internalID: 7338495404686391394
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemigo_4
+      name: ChaserEnemy_4
       rect:
         serializedVersion: 2
         x: 128
@@ -378,14 +381,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ade0191f63a178e90800000000000000
-      internalID: -7023616270577627430
+      spriteID: 5078630fdebbbf5d0800000000000000
+      internalID: -3027619693864777979
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemigo_5
+      name: ChaserEnemy_5
       rect:
         serializedVersion: 2
         x: 160
@@ -400,14 +403,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c1154ed1554877e20800000000000000
-      internalID: 3348290349081841948
+      spriteID: 3bd761ea597f70c10800000000000000
+      internalID: 2019855180141854131
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemigo_6
+      name: ChaserEnemy_6
       rect:
         serializedVersion: 2
         x: 192
@@ -422,14 +425,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: cf6aecc5ace456470800000000000000
-      internalID: 8387196512094824188
+      spriteID: ec16a85dced7e8020800000000000000
+      internalID: 2345950912054976974
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemigo_7
+      name: ChaserEnemy_7
       rect:
         serializedVersion: 2
         x: 224
@@ -444,14 +447,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: afa84fd4e400b58c0800000000000000
-      internalID: -4009610706927973638
+      spriteID: 89c074f98a8abb6d0800000000000000
+      internalID: -2973597686767874920
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemigo_8
+      name: ChaserEnemy_8
       rect:
         serializedVersion: 2
         x: 256
@@ -466,14 +469,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1b5b2a424e38d6f40800000000000000
-      internalID: 5723375717348193713
+      spriteID: ddc537eaf57c1b240800000000000000
+      internalID: 4805841491143646429
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemigo_9
+      name: ChaserEnemy_9
       rect:
         serializedVersion: 2
         x: 288
@@ -488,14 +491,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3010bc5c50cd09320800000000000000
-      internalID: 2562790105325175043
+      spriteID: da78563f66ea49870800000000000000
+      internalID: 8688761338297943981
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemigo_10
+      name: ChaserEnemy_10
       rect:
         serializedVersion: 2
         x: 320
@@ -510,14 +513,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 92715f73eb7144d90800000000000000
-      internalID: -7114535405588506839
+      spriteID: a71d174e5673042f0800000000000000
+      internalID: -990731007257620102
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemigo_11
+      name: ChaserEnemy_11
       rect:
         serializedVersion: 2
         x: 352
@@ -532,14 +535,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a09c65090ea706d80800000000000000
-      internalID: -8259466611684620022
+      spriteID: 21d6cae62cfd20a00800000000000000
+      internalID: 721384916506144018
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemigo_12
+      name: ChaserEnemy_12
       rect:
         serializedVersion: 2
         x: 384
@@ -554,14 +557,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f17a10ab46999a580800000000000000
-      internalID: -8815346137704585441
+      spriteID: 580a0348cf460a5a0800000000000000
+      internalID: -6512094025465421691
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemigo_13
+      name: ChaserEnemy_13
       rect:
         serializedVersion: 2
         x: 416
@@ -576,14 +579,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: bba4723ca1be93ba0800000000000000
-      internalID: -6108592919375557957
+      spriteID: 2b65ef76e079cb580800000000000000
+      internalID: -8810000682913474894
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemigo_14
+      name: ChaserEnemy_14
       rect:
         serializedVersion: 2
         x: 448
@@ -598,14 +601,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5e94162a335cebc80800000000000000
-      internalID: -8304983837266327067
+      spriteID: 2cff6a79cce945450800000000000000
+      internalID: 6076656398784462786
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemigo_15
+      name: ChaserEnemy_15
       rect:
         serializedVersion: 2
         x: 480
@@ -620,14 +623,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8aa061f8ee7f996d0800000000000000
-      internalID: -2983080674181379416
+      spriteID: 36505029b1d575d80800000000000000
+      internalID: -8262032618392582813
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemigo_16
+      name: ChaserEnemy_16
       rect:
         serializedVersion: 2
         x: 512
@@ -642,14 +645,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c2c1050140d60e5f0800000000000000
-      internalID: -729463275413038036
+      spriteID: 1636d4f0a2ad3d8b0800000000000000
+      internalID: -5128515676464651423
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemigo_17
+      name: ChaserEnemy_17
       rect:
         serializedVersion: 2
         x: 544
@@ -664,14 +667,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: fd1d8801b7a88ed40800000000000000
-      internalID: 5613889196680335839
+      spriteID: 50295bdcabc37dd60800000000000000
+      internalID: 7914861643139748357
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemigo_18
+      name: ChaserEnemy_18
       rect:
         serializedVersion: 2
         x: 576
@@ -686,14 +689,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3b02683595068a440800000000000000
-      internalID: 4947310127436144819
+      spriteID: 163f5b6623caf5ab0800000000000000
+      internalID: -5017102127395900575
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemigo_19
+      name: ChaserEnemy_19
       rect:
         serializedVersion: 2
         x: 608
@@ -708,14 +711,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 54a2f4ed783e04710800000000000000
-      internalID: 1675589234071644741
+      spriteID: c4ea92f6b5765ff20800000000000000
+      internalID: 3455781931481411148
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemigo_20
+      name: ChaserEnemy_20
       rect:
         serializedVersion: 2
         x: 640
@@ -730,14 +733,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 027d0a9e30e083120800000000000000
-      internalID: 2393678611914741536
+      spriteID: 39724fc8e43bdd540800000000000000
+      internalID: 5034377108423714707
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemigo_21
+      name: ChaserEnemy_21
       rect:
         serializedVersion: 2
         x: 672
@@ -752,14 +755,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6fe230bafb94d3390800000000000000
-      internalID: -7837026688998101258
+      spriteID: 4aa5168c26670aa50800000000000000
+      internalID: 6530349626327915172
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemigo_22
+      name: ChaserEnemy_22
       rect:
         serializedVersion: 2
         x: 704
@@ -774,14 +777,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 46b61c902c58130c0800000000000000
-      internalID: -4597746676134745244
+      spriteID: 84e650dbbb24a5b80800000000000000
+      internalID: -8405332380436042168
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemigo_23
+      name: ChaserEnemy_23
       rect:
         serializedVersion: 2
         x: 736
@@ -796,14 +799,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4218d11825a6cbb20800000000000000
-      internalID: 3151510741838561572
+      spriteID: d148d2a5063151a30800000000000000
+      internalID: 4185272733261464605
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemigo_24
+      name: ChaserEnemy_24
       rect:
         serializedVersion: 2
         x: 768
@@ -818,14 +821,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7a716a4c767db8a10800000000000000
-      internalID: 1912859307429730215
+      spriteID: 0867ace4ad0cd0bb0800000000000000
+      internalID: -4968102770062494080
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemigo_25
+      name: ChaserEnemy_25
       rect:
         serializedVersion: 2
         x: 800
@@ -840,14 +843,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d88a2a89bef07b390800000000000000
-      internalID: -7802750324843566963
+      spriteID: 4aa73ef26b771cfd0800000000000000
+      internalID: -2323444308375274844
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemigo_26
+      name: ChaserEnemy_26
       rect:
         serializedVersion: 2
         x: 832
@@ -862,14 +865,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 35fbc18d1138096e0800000000000000
-      internalID: -1832820935676346541
+      spriteID: 29dd874c669b69010800000000000000
+      internalID: 1195346602147503506
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemigo_27
+      name: ChaserEnemy_27
       rect:
         serializedVersion: 2
         x: 864
@@ -884,8 +887,294 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: bb2cdd753b9bf23b0800000000000000
-      internalID: -5535001237090614597
+      spriteID: c34884ed13e6b2260800000000000000
+      internalID: 7073868800177243196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaserEnemy_28
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 675992bc634a94c60800000000000000
+      internalID: 7802948384639784310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaserEnemy_29
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dbde8b1272077ff0800000000000000
+      internalID: -38559382697485355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaserEnemy_30
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f161bdada541ee0800000000000000
+      internalID: -1291307297123459306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaserEnemy_31
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe4149189469fa940800000000000000
+      internalID: 5309627728143848687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaserEnemy_32
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c101ae869fab9630800000000000000
+      internalID: 3934931760611131843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaserEnemy_33
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 712b6a179752627d0800000000000000
+      internalID: -2943624102912019945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaserEnemy_34
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa644844ddb4baf0800000000000000
+      internalID: -381471348976489814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaserEnemy_35
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54ce2fdcdf2ab9d80800000000000000
+      internalID: -8242815482005885883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaserEnemy_36
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1726746c5077bae20800000000000000
+      internalID: 3362912413447316081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaserEnemy_37
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb601f5b9f7e9c780800000000000000
+      internalID: -8662137348585093442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaserEnemy_38
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8c3721e94af459e0800000000000000
+      internalID: -1633405569611645809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaserEnemy_39
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1c7731cc5585eb70800000000000000
+      internalID: 8927688469757000734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaserEnemy_40
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47df067a5fa487ac0800000000000000
+      internalID: -3857250661907235468
       vertices: []
       indices: 
       edges: []
@@ -894,7 +1183,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 8eae18f96b78ee9458af4b9bb5a4668c
+    spriteID: 2644bb683d51fdf409b45e1f99d5345a
     internalID: 0
     vertices: []
     indices: 
@@ -906,34 +1195,47 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Enemigo_0: -3935032340282478731
-      Enemigo_1: 5640606235071657281
-      Enemigo_10: -7114535405588506839
-      Enemigo_11: -8259466611684620022
-      Enemigo_12: -8815346137704585441
-      Enemigo_13: -6108592919375557957
-      Enemigo_14: -8304983837266327067
-      Enemigo_15: -2983080674181379416
-      Enemigo_16: -729463275413038036
-      Enemigo_17: 5613889196680335839
-      Enemigo_18: 4947310127436144819
-      Enemigo_19: 1675589234071644741
-      Enemigo_2: 522171849847597119
-      Enemigo_20: 2393678611914741536
-      Enemigo_21: -7837026688998101258
-      Enemigo_22: -4597746676134745244
-      Enemigo_23: 3151510741838561572
-      Enemigo_24: 1912859307429730215
-      Enemigo_25: -7802750324843566963
-      Enemigo_26: -1832820935676346541
-      Enemigo_27: -5535001237090614597
-      Enemigo_3: -3768304701640517837
-      Enemigo_4: -7023616270577627430
-      Enemigo_5: 3348290349081841948
-      Enemigo_6: 8387196512094824188
-      Enemigo_7: -4009610706927973638
-      Enemigo_8: 5723375717348193713
-      Enemigo_9: 2562790105325175043
+      ChaserEnemy_0: -1409448038111149204
+      ChaserEnemy_1: -5297330154540756488
+      ChaserEnemy_10: -990731007257620102
+      ChaserEnemy_11: 721384916506144018
+      ChaserEnemy_12: -6512094025465421691
+      ChaserEnemy_13: -8810000682913474894
+      ChaserEnemy_14: 6076656398784462786
+      ChaserEnemy_15: -8262032618392582813
+      ChaserEnemy_16: -5128515676464651423
+      ChaserEnemy_17: 7914861643139748357
+      ChaserEnemy_18: -5017102127395900575
+      ChaserEnemy_19: 3455781931481411148
+      ChaserEnemy_2: -7649073136278577628
+      ChaserEnemy_20: 5034377108423714707
+      ChaserEnemy_21: 6530349626327915172
+      ChaserEnemy_22: -8405332380436042168
+      ChaserEnemy_23: 4185272733261464605
+      ChaserEnemy_24: -4968102770062494080
+      ChaserEnemy_25: -2323444308375274844
+      ChaserEnemy_26: 1195346602147503506
+      ChaserEnemy_27: 7073868800177243196
+      ChaserEnemy_28: 7802948384639784310
+      ChaserEnemy_29: -38559382697485355
+      ChaserEnemy_3: 7338495404686391394
+      ChaserEnemy_30: -1291307297123459306
+      ChaserEnemy_31: 5309627728143848687
+      ChaserEnemy_32: 3934931760611131843
+      ChaserEnemy_33: -2943624102912019945
+      ChaserEnemy_34: -381471348976489814
+      ChaserEnemy_35: -8242815482005885883
+      ChaserEnemy_36: 3362912413447316081
+      ChaserEnemy_37: -8662137348585093442
+      ChaserEnemy_38: -1633405569611645809
+      ChaserEnemy_39: 8927688469757000734
+      ChaserEnemy_4: -3027619693864777979
+      ChaserEnemy_40: -3857250661907235468
+      ChaserEnemy_5: 2019855180141854131
+      ChaserEnemy_6: 2345950912054976974
+      ChaserEnemy_7: -2973597686767874920
+      ChaserEnemy_8: 4805841491143646429
+      ChaserEnemy_9: 8688761338297943981
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
